@@ -25,5 +25,5 @@
 ### [Player Mechanics](https://github.com/we34ty/Content-Lock/wiki/Player-Mechanics)
 ***
 * [Stamina](https://github.com/we34ty/Content-Lock/wiki/Stamina)
-* Food
-* Graves
+* [Food](https://github.com/we34ty/Content-Lock/wiki/Food)
+* [Graves](https://github.com/we34ty/Content-Lock/wiki/Graves)
