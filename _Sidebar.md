@@ -1,2 +1,2 @@
 ## Home
-## Status Effects 
+### Status Effects 
