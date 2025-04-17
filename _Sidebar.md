@@ -1,2 +1,2 @@
 ## Home
-### Status Effects
+### [Status Effects](https://github.com/we34ty/Content-Lock/wiki/Status-Effects)
