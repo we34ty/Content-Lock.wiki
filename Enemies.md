@@ -1,4 +1,4 @@
 Choose a topic:
-Balancing
-Scaling
-Bosses
+* Balancing
+* Scaling
+* Bosses
