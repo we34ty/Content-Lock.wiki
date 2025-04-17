@@ -5,6 +5,4 @@ Welcome to the Content Lock wiki! Choose your category of interest.
 * Progression
 * Enemies
 * Items
-* Stamina
-* Graves
-* Leveling
+* Player Mechanics
