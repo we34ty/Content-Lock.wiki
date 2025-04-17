@@ -1,12 +1,12 @@
 ## [Home](https://github.com/we34ty/Content-Lock/wiki/Home)
 ### [Status Effects](https://github.com/we34ty/Content-Lock/wiki/Status-Effects)
 ***
-* Bleed
-* Corruption
+* [Bleed](https://github.com/we34ty/Content-Lock/wiki/Bleed)
+* [Corruption](https://github.com/we34ty/Content-Lock/wiki/Corruption)
 ### [World](https://github.com/we34ty/Content-Lock/wiki/World)
 ***
-* Worldgen
-* Structures
+* [Worldgen](https://github.com/we34ty/Content-Lock/wiki/Worldgen)
+* [Structures](https://github.com/we34ty/Content-Lock/wiki/Structures)
 ### [Progressiom](https://github.com/we34ty/Content-Lock/wiki/Progression)
 ***
 
