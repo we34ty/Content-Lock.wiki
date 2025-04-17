@@ -1,3 +1,3 @@
-Choose one of the topics:
+Choose a topic:
 * Worldgen
 * Structures
