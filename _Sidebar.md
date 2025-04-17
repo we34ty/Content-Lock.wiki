@@ -10,4 +10,4 @@
 ### [Items](https://github.com/we34ty/Content-Lock/wiki/Items)
 
 ### [Player Mechanics](https://github.com/we34ty/Content-Lock/wiki/Player-Mechanics)
-> [Stamina](https://github.com/we34ty/Content-Lock/wiki/Stamina)
+* [Stamina](https://github.com/we34ty/Content-Lock/wiki/Stamina)
