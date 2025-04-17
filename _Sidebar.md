@@ -27,3 +27,4 @@
 * [Stamina](https://github.com/we34ty/Content-Lock/wiki/Stamina)
 * [Food](https://github.com/we34ty/Content-Lock/wiki/Food)
 * [Graves](https://github.com/we34ty/Content-Lock/wiki/Graves)
+* [Sleeping](https://github.com/we34ty/Content-Lock/wiki/Sleeping)
