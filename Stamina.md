@@ -1,4 +1,4 @@
-This datapack introduces a customized implementation of a stamina system, which completely replaces the hunger. Main display replaces the hunger bar and occupies 2/3 of its width.
+This datapack introduces a customized implementation of a stamina system, which completely replaces the hunger. Main display replaces the hunger bar and occupies around 2/3 of its width.
 
 Main Mechanics:
 * Sprinting consumes 1 stamina every tick or 20 stamina a second.
