@@ -12,9 +12,9 @@
 
 ### [Enemies](https://github.com/we34ty/Content-Lock/wiki/Enemies)
 ***
-* Balancing
-* Scaling
-* Bosses
+* [Balancing](https://github.com/we34ty/Content-Lock/wiki/Balancing)
+* [Scaling](https://github.com/we34ty/Content-Lock/wiki/Scaling)
+* [Bosses](https://github.com/we34ty/Content-Lock/wiki/Bosses)
 ### [Items](https://github.com/we34ty/Content-Lock/wiki/Items)
 ***
 * Recipes
