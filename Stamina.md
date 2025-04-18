@@ -11,3 +11,4 @@ Main Mechanics:
     * (1-(movement efficiency))*100
 * Player's max stamina is determined based on their movement efficiency attribute following the formula:
   * ((movement efficiency)*1600)+100
+* Each player begins with 0.25 movement efficiency, which can be increased by leveling up.
