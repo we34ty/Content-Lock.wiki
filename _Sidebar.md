@@ -17,11 +17,11 @@
 * [Bosses](https://github.com/we34ty/Content-Lock/wiki/Bosses)
 ### [Items](https://github.com/we34ty/Content-Lock/wiki/Items)
 ***
-* Recipes
-* Weapons
-* Armor
-* Enchantments
-* Boss Summons
+* [Recipes](https://github.com/we34ty/Content-Lock/wiki/Recipes)
+* [Weapons](https://github.com/we34ty/Content-Lock/wiki/Weapons)
+* [Armor](https://github.com/we34ty/Content-Lock/wiki/Armor)
+* [Enchantments](https://github.com/we34ty/Content-Lock/wiki/Enchantments)
+* [Boss Summons](https://github.com/we34ty/Content-Lock/wiki/Boss-Summons)
 ### [Player Mechanics](https://github.com/we34ty/Content-Lock/wiki/Player-Mechanics)
 ***
 * [Stamina](https://github.com/we34ty/Content-Lock/wiki/Stamina)
