@@ -8,5 +8,6 @@ Here's a list of all of the new structures:
 * Mayisland
 * Enderlavachicken
 * Czarnuh
+* Wanna
 
 Most of the structure chests now have great chance of containing enchanted books with 1 enchant at first level as well as a couple of xp bottles. This is the main way of obtaining both of these items as to encourage players to look for structures to enchant their items or level up.
