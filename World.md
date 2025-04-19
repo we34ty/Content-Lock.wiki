@@ -1,3 +1,3 @@
 Choose a topic:
-* Worldgen
-* Structures
+* [Worldgen](https://github.com/we34ty/Content-Lock/wiki/Worldgen)
+* [Structures](https://github.com/we34ty/Content-Lock/wiki/Structures)
