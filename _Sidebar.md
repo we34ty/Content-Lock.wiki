@@ -7,7 +7,7 @@
 ***
 * [Worldgen](https://github.com/we34ty/Content-Lock/wiki/Worldgen)
 * [Structures](https://github.com/we34ty/Content-Lock/wiki/Structures)
-### [Progressiom](https://github.com/we34ty/Content-Lock/wiki/Progression)
+### [Progression](https://github.com/we34ty/Content-Lock/wiki/Progression)
 ***
 
 ### [Enemies](https://github.com/we34ty/Content-Lock/wiki/Enemies)
