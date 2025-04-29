@@ -1,3 +1,4 @@
+Bleed is displayed to the left of player health and can only be seen when player has more than 0 stacks of it.
 * Can hold up to 120 stacks.
 * Loses 2 stacks every second.
 * Players that take damage gain the amount of percent of health lost in stacks, which means for the bleed to activate the player has to take 120% of their max health in damage.
