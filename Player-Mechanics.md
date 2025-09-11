@@ -3,3 +3,4 @@ This datapack introduces a variety of new player mechanics as well as reworking 
 * [Food](https://github.com/we34ty/Content-Lock/wiki/Food)
 * [Graves](https://github.com/we34ty/Content-Lock/wiki/Graves)
 * [Sleeping](https://github.com/we34ty/Content-Lock/wiki/Sleeping)
+* [Leveling](https://github.com/we34ty/Content-Lock/wiki/Leveling)
