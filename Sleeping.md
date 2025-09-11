@@ -11,3 +11,5 @@
   * Trying to sleep during this time will cause a phantom to spawn and damage the player.
   * During this time spiders have a chance to turn into phantoms during nights under clear sky when spawning.
   * After the 3 nights have passed the counter is reset back to 0.
+<img width="1254" height="74" alt="image" src="https://github.com/user-attachments/assets/81610055-c18a-4f57-8685-63e2e8c0a0e5" />
+
