@@ -1,4 +1,4 @@
-Player can earn levels by combining bottles o' enchanting with various materials found underground. Any other methods of obtaining XP have been also removed, which eliminates the need for XP farms.
+Player can earn levels by combining bottles o' enchanting with various materials found underground. Any other methods of obtaining XP have been also removed, which eliminates the need for XP farms. Dying, enchanting or using anvil also doesn't reduce the player's level, which allows for near infinite usage of such functions with no repercussions.
 
 For each level gained by the player they also obtain a single skill point which can be spent on upgrading their stats. To spend their skill points players have to lie in bed and choose on of the options displayed to them on the chat using their mouse. Skill points cannot be removed one-by-one, but the player has the choice of getting a refund of all their points and setting all their stat bonuses to 0.
 
