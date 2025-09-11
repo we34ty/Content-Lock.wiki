@@ -1,0 +1,1 @@
+Some hostile mobs have a chance to turn into their own scaled version. The chance is higher in the lower parts of the world, while also increasing when the player progresses through the game.
