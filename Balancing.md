@@ -78,3 +78,7 @@ Some of the monsters have received more or less needed buffs, while others have 
   * Have a step height of 3 blocks.
   * Burn 60% shorter.
   * Have 2x larger follow range.
+* Vex
+  * Have 30% less health.
+  * Their size is doubled.
+* Pets and Mounts also have multiple buffs, but check it out for yourself.
