@@ -1,0 +1,1 @@
+This datapack reworks a lot of old enchantments, while also introducing a couple of new ones. Most of the vanilla enchantments can be found inside loot chests, trial vaults, etc. while all the new ones can be obtained only through the enchanting table and can be only applied to specific material.
