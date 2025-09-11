@@ -12,4 +12,9 @@
   * During this time spiders have a chance to turn into phantoms during nights under clear sky when spawning.
   * After the 3 nights have passed the counter is reset back to 0.
 <img width="1254" height="74" alt="image" src="https://github.com/user-attachments/assets/81610055-c18a-4f57-8685-63e2e8c0a0e5" />
+* The clock is capable of displaying how many nights have been skipped in a row, which is represented by this little icon.
+<img width="47" height="48" alt="image" src="https://github.com/user-attachments/assets/cc63fcf6-b527-47af-8474-9d36fb6845d5" /> 
+<img width="48" height="38" alt="image" src="https://github.com/user-attachments/assets/293ab7b7-1eb4-4130-ad7f-6b3a209593c8" />
+
+
 
