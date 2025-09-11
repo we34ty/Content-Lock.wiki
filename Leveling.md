@@ -7,3 +7,11 @@ Having any amount of skill points will display a unique message, telling the pla
 Pressing the "Close Menu" button will make the player unable to use their skill points untill they interact with a bed again, but doing so will allow them to skip the night.
 
 <img width="694" height="336" alt="image" src="https://github.com/user-attachments/assets/c7b74028-c2b5-448d-b4a6-09f4c162f689" />
+
+Bonuses given by leveling each skill are:
+*Vitality - +0.5 max HP
+*Load - +5% equipment load (increases movement efficiency by 0.05)
+*Dexterity - +1.5% attack speed, +2.5% mining efficiency (increases mining efficiency by 0.25)
+*Strength - +1.5% attack damage
+*Reach - +1.5% entity interaction range, +2.5% block interaction range
+*Fleetness - +5% movement speed
