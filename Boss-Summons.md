@@ -10,3 +10,5 @@ Currently there are only 2 ways of summoning bosses in the game, using and item 
   * Must be used in the Overworld
 * Zombified Piglin Princess' Guiding Star
   * Can only be used in the Nether Wastes
+
+If a boss despawns after being summoned by a player they should leave the item used to summon them right where they stood. This might not work with the Death Rider due to unknown reasons.
