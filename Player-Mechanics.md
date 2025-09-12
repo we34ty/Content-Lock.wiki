@@ -4,3 +4,4 @@ This datapack introduces a variety of new player mechanics as well as reworking 
 * [Graves](https://github.com/we34ty/Content-Lock/wiki/Graves)
 * [Sleeping](https://github.com/we34ty/Content-Lock/wiki/Sleeping)
 * [Leveling](https://github.com/we34ty/Content-Lock/wiki/Leveling)
+* [Boss Spectating](https://github.com/we34ty/Content-Lock/wiki/Boss-Spectating)
