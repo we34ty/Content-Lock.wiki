@@ -6,7 +6,8 @@ To use a Quarry you have to place it down pointing it's output towards a chest, 
 
 <img width="356" height="259" alt="image" src="https://github.com/user-attachments/assets/79203f23-6fe5-484e-adb8-9bc535659391" />
 <img width="348" height="288" alt="image" src="https://github.com/user-attachments/assets/6eac0604-ae2c-455c-b688-01f44121b748" />
-Properly set up Quarry.
+
+_Properly set up Quarry._
 
 When properly set up the Quarry will mine in a 8x8 area on opposite side of the Quarry's output starting from the back of the block and going to its left. Upon reaching the 8th block it will turn around and move to the next row. The mined block is the first one below the Quarry mining point and has basically an unlimited range on how low it can go before stopping.
 
