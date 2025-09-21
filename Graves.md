@@ -12,4 +12,8 @@
 * When dying in void a grave will try to find the nearest safe location to spawn.
 * Graves can be toggled to tell the players the coordinates and dimension of their death.
 
+<img width="452" height="437" alt="image" src="https://github.com/user-attachments/assets/70fa5940-e17c-4db6-9819-b69b7dc25425" />
+
+_An example of a grave._
+
 *Can be toggled
