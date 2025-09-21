@@ -1,6 +1,6 @@
 Quarries can be crafted using 3 cobblestone, 2 blocks of copper, 1 redstone, 2 hoppers and a netherite ingot. They look like droppers and can be used as them if powered with redstone signal, but their main functionallity requires a little bit more setup.
 
-<img width="512" height="275" alt="image" src="https://github.com/user-attachments/assets/6309fd73-a59e-4201-af1e-8118410596b4" />
+<img width="483" height="273" alt="image" src="https://github.com/user-attachments/assets/7f2a45f5-2a5e-4ae2-aa93-90c87e10ec23" />
 
 To use a Quarry you have to place it down pointing it's output towards a chest, which is going to store all of the mined materials. To start mining place any pickaxe in the middle slot of the Quarry, any additional enchants will also influence the mining speed, amount of certain drops and if the effect of silk touch will apply to the mined blocks or not.
 
