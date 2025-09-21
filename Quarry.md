@@ -12,6 +12,7 @@ When properly set up the Quarry will mine in a 8x8 area on opposite side of the 
 <img width="630" height="381" alt="image" src="https://github.com/user-attachments/assets/0329b673-0ff3-458f-9402-37ed13e1457d" />
 
 Additional settings can be used inside of the Quarry's inventory. Placing a redstone torch to the bottom of the pickaxe and any other item inside will prevent the Quarry from picking up said item and placing it inside of a chest. Doing the same thing with no torch is going to make the Quarry pick up ONLY the specified items.
+
 <img width="307" height="279" alt="image" src="https://github.com/user-attachments/assets/687339d3-aa22-4120-94e5-f0a764f0a58c" />
 <img width="308" height="271" alt="image" src="https://github.com/user-attachments/assets/9ad58bc4-875e-4367-ab5b-5aad8ef18bb1" />
 
